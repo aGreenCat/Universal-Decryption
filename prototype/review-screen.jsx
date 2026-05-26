@@ -120,7 +120,6 @@ function Review({ puzzleIndex, onBack }) {
             <h2 className="rv-title">✦ {puzzle.vignette.title}</h2>
             <div className="rv-sub">{puzzle.vignette.subtitle}</div>
             <p className="rv-body">{puzzle.vignette.body}</p>
-            <div className="rv-image">{puzzle.vignette.caption.toUpperCase()}</div>
           </div>
         </div>
       </div>

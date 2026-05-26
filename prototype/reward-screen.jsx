@@ -74,8 +74,6 @@ function Reward({ puzzleIndex, onNext, onMap, hasNext }) {
 
         <div className="v-body">{p.vignette.body}</div>
 
-        <div className="v-image">{p.vignette.caption.toUpperCase()}</div>
-
         <div className="vignette-foot">
           <span className="chip" style={{ border: "none", padding: 0 }}>
             ↘ added to your log

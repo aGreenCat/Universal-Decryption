@@ -414,16 +414,6 @@ body {
 }
 .vignette .v-sub { font-family: var(--mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-soft); }
 .vignette .v-body { font-family: var(--serif); font-size: 18px; line-height: 1.55; color: var(--ink); margin-top: 18px; }
-.vignette .v-image {
-  margin-top: 18px; height: 120px; border-radius: 10px;
-  background:
-    repeating-linear-gradient(45deg, rgba(126,232,224,0.06) 0 1px, transparent 1px 10px),
-    rgba(126, 232, 224, 0.04);
-  border: 1px dashed rgba(126,232,224,0.2);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--mono); font-size: 10px; letter-spacing: 2px;
-  text-transform: uppercase; color: var(--ink-soft); padding: 0 16px; text-align: center;
-}
 .vignette-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
 .vignette .v-actions { display: flex; gap: 10px; }
 .btn-pill {
@@ -468,14 +458,4 @@ body {
 .review-vignette .rv-body {
   font-family: var(--serif); font-size: 16px; line-height: 1.55;
   color: var(--ink); margin: 14px 0 0;
-}
-.review-vignette .rv-image {
-  margin-top: 14px; height: 90px; border-radius: 10px;
-  background:
-    repeating-linear-gradient(45deg, rgba(126,232,224,0.06) 0 1px, transparent 1px 10px),
-    rgba(126, 232, 224, 0.04);
-  border: 1px dashed rgba(126,232,224,0.2);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--mono); font-size: 10px; letter-spacing: 2px;
-  text-transform: uppercase; color: var(--ink-soft); padding: 0 16px; text-align: center;
 }

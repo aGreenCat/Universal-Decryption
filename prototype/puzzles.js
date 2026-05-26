@@ -32,11 +32,9 @@ window.PUZZLES = [
       title: "TRANSIT",
       subtitle: "a tiny periodic flicker",
       body:
-        "A planet crossing in front of its star dims that star by a fraction of a percent. From this thin signal, " +
-        "we now have records of thousands of worlds we'll never visit. " +
-        "Some are about the right size, at about the right distance, with about the right temperature for liquid water. " +
-        "There may be someone on one of them, watching their own star flicker, wondering.",
-      caption: "Lightcurve · planetary transit dip, ~1% depth",
+        "The transit method is one of the few ways we have of detecting exoplanets. I first read about it in Neil DeGrasse Tyson's Astrophysics for People in a Hurry. " +
+        "When a planet transits its star, we observe a dimming in light. Over a period of time, we can detect the periodic fluctuation and thus the exoplanet. " +
+        "I was struck by how simple it was to understand this concept and how much information we could extract thanks to it.",
     },
   },
   {
@@ -61,10 +59,9 @@ window.PUZZLES = [
       title: "TELESCOPE",
       subtitle: "a piece of glass that broke a worldview",
       body:
-        "Galileo's first telescope made the moon a place rather than a light. He saw mountains, valleys, craters — " +
-        "and that Jupiter had its own moons, which meant not everything orbited Earth. " +
-        "A tube the size of a paper-towel roll, pointed at the right thing, can dismantle a thousand years of certainty.",
-      caption: "Photo · Galileo's surviving telescope, Florence",
+        "Telescopes have really been a game-changer for astronomers. They've gotten better and better over the years, and today's telescopes are now in space, bypassing the atmospheric interference. " +
+        "I used to think that deep space telescopes were in deep space, like outside our solar system. But now I know they're actually much closer to us than I thought. " +
+        "It's not the proximity to other stars that makes this telescope powerful, it's the unfiltered collection of light from the universe.",
     },
   },
   {
@@ -88,10 +85,9 @@ window.PUZZLES = [
       title: "ASTERISM",
       subtitle: "agreements with the dead",
       body:
-        "A constellation is a formal pattern recognized across cultures. An asterism is informal — the Big Dipper, the Summer Triangle, the Northern Cross. " +
-        "Someone, once, looked up and said it looks like X. Everyone after agreed and didn't write it down. " +
-        "Most of the patterns we see in the sky are like this.",
-      caption: "Star chart · Big Dipper highlighted within Ursa Major",
+        "Asterisms are different from constellations. Most people know about the Big Dipper, but most probably don't know that it is an asterism within the Ursa Major constellation. " +
+        "Popular science often neglects to teach this word. In sophomore year of college, I really enjoyed recognizing asterisms in the night sky. Cassiopeia was the easiest to recognize for me. " +
+        "Also, I just really like the word \"asterism\".",
     },
   },
   {
@@ -116,10 +112,9 @@ window.PUZZLES = [
       title: "GRAVITY",
       subtitle: "the shape of space, not a force",
       body:
-        "Newton called it a force. Einstein called it a shape — mass curves space, and space tells mass how to move. " +
-        "Both descriptions predict where the planet will be tomorrow. " +
-        "Only one of them lets you imagine the universe as a stretched bedsheet, which is why we still use it for diagrams.",
-      caption: "Diagram · spacetime curvature near a massive body",
+        "Gravity is one of those ideas that physicists thought they understood until Einstein's relativity came along. It's hard to visualize sometimes even with the popular 2D demonstration with a hula-hoop. " +
+        "You're telling me that there's a shape to the space of the universe? " +
+        "I'm also fascinated how it was also able to predict the presence of black holes and eventually gravitational waves.",
     },
   },
   {
@@ -142,10 +137,8 @@ window.PUZZLES = [
       title: "SUPERNOVA",
       subtitle: "a star's last sentence",
       body:
-        "When a massive star runs out of fuel, it collapses and rebounds in seconds, briefly outshining its entire galaxy. " +
-        "Every atom heavier than iron in your body — the iodine in your thyroid, the calcium in your teeth — was forged in one. " +
-        "You are made of stars that have already died.",
-      caption: "Photo · supernova remnant in expanding shock front",
+        "Supernovas are the explosion of a massive star when it dies. It is spectacular and colorful. I've always loved the notion that stars can \"go out with a bang\". " +
+        "What I did not realize was that supernovas were so bright, they could outshine an entire galaxy for a period of time.",
     },
   },
   {
@@ -169,10 +162,8 @@ window.PUZZLES = [
       title: "SPECTRA",
       subtitle: "starlight, line by line",
       body:
-        "Stretch starlight through a prism and you don't get a smooth rainbow — you get one with thin dark lines, like a barcode. " +
-        "Each line is the fingerprint of an element absorbing light at a specific wavelength. " +
-        "We know what stars are made of because they tell us, in their own light.",
-      caption: "Spectrogram · solar absorption lines (Fraunhofer)",
+        "The spectra of a star reveals so much information about a distant star. I love the idea of being able to determine the atmospheric make-up of an exoplanet by analyzing the spectra of its star. " +
+        "We did an experiment in class that showed how different chemicals absorbed light at specific wavelengths, creating unique signatures in the overall spectrum of light that emerged.",
     },
   },
   {
@@ -196,9 +187,9 @@ window.PUZZLES = [
       title: "SUNSPOT",
       subtitle: "weather on the sun",
       body:
-        "Galileo got in trouble for noticing them. Sunspots are cooler regions where the sun's magnetic field punches through and suppresses convection. " +
-        "They come and go on an eleven-year cycle. The sun is not the eternal, unchanging fire the medieval church needed it to be — it's a weather system.",
-      caption: "Photo · sunspot group at 5000× magnification",
+        "I first saw a sunspot during an interactive demonstration in class. We were out in Central Park with an instrument that could project the sun onto a piece of paper. The sunspot would show up as a darkened spot on the sun. " +
+        "I remember asking how we could be sure that tiny pinprick was not a speck of dust and really a part of the sun. Well, if the spot would move with the sun, then surely it was part of the sun. " +
+        "I also learned that solar weather is important to study because it can affect our life on Earth.",
     },
   },
   {
@@ -221,9 +212,9 @@ window.PUZZLES = [
       title: "SPACETIME",
       subtitle: "one fabric, not two",
       body:
-        "Space and time aren't separate stages where things happen. They're one fabric that bends, stretches, and compresses depending on who's measuring. " +
-        "A second on a fast-moving rocket is shorter than a second on Earth. The universe doesn't care which one you call 'real.'",
-      caption: "Diagram · light cones, past and future",
+        "Spacetime is perhaps one of the hardest concepts to grasp in astrophysics. It is the fabric of our universe, dictating the four dimensions of reality as we know it. " +
+        "I still struggle to understand how the time component factors into it all, but for now, I can be content with the fact that time is not a spatial dimension. " +
+        "Relativity really changed our fundamental understanding of the universe.",
     },
   },
   {
@@ -249,10 +240,9 @@ window.PUZZLES = [
       title: "NEUTRON STAR",
       subtitle: "physics taken past its breaking point",
       body:
-        "What's left after the biggest stars explode is so dense that a sugar-cube of it would weigh a billion tons on Earth. " +
-        "A neutron star is what gravity makes when nothing else can hold the line — a tiny, fast-spinning corpse of physics, " +
-        "still glowing, still pulsing, still doing the only thing it knows how to do.",
-      caption: "Diagram · neutron-star cross-section, log scale",
+        "I've known about Neutron Stars for a while, but never really understood what they were. Small, white balls of energy. Through this course, I've learned that they are the remnants of massive stars after a supernova. " +
+        "They are made entirely of neutrons and only about 20 kilometers across in size! " +
+        "They spin extremely fast, and when their electromagnetic beam sweeps past Earth we can detect them as pulsars.",
     },
   },
   {
@@ -277,9 +267,9 @@ window.PUZZLES = [
       title: "ASTRONOMY",
       subtitle: "the oldest science",
       body:
-        "Babylonian priests were charting eclipses three thousand years ago using nothing but eyes and patience. " +
-        "We've added telescopes, satellites, supercomputers — and we still mostly do the same thing: look up, write down what we see, wait to be surprised.",
-      caption: "Illustration · 17th-century star atlas spread",
+        "Astronomy has long fascinated me. I took this course to increase my astronomy knowledge and see if I could do more with my passion for space. I hoped the course would be scientific and technical. " +
+        "And while the course delivered that, it also did something I didn't expect. By connecting astronomy to the personal experience, it made space feel personal. " +
+        "I came away with insights I wouldn't have found in a purely technical course, and a fresh perspective on my relationship with the universe.",
     },
   },
 ];
